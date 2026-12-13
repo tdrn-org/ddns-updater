@@ -14,8 +14,8 @@ github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.16 h1:PotmxOWqi57VcxKXe
 github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.16/go.mod h1:JccY1f0MiUR87igDSGP9nDalbCq57Zhis+Y4uE6tvq8=
 github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.16 h1:bWoYJYpid0zXdCRtVtw9l5x7OVJQltiSl8GmNNWneWA=
 github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.16/go.mod h1:LycSBK17P+QuhKrRYLk7RQckE8S7LzrVf7uPWQINoO8=
-github.com/aws/aws-sdk-go-v2/service/route53 v1.73.3 h1:Y8qDPkYt9KuytX9ENGOF2aAQWOSkkG+dCUFte3IlVfQ=
-github.com/aws/aws-sdk-go-v2/service/route53 v1.73.3/go.mod h1:T262VnlWvuAhq/HJ4g+1GkfK9hAJmY3bG07Zcq+s6x4=
+github.com/aws/aws-sdk-go-v2/service/route53 v1.74.0 h1:ynVucypILLWbK7mjX6X2+kdfJxSDhrbddGLOzXyGUPg=
+github.com/aws/aws-sdk-go-v2/service/route53 v1.74.0/go.mod h1:bn9rCWIZxFinB7XLjPr2GF7ITYdi+inaqIITjIly1eM=
 github.com/aws/smithy-go v1.29.0 h1:Ab/tU0YZ/n8dgnbV9LOit9rB1HXhL8/yNVt4akZLasc=
 github.com/aws/smithy-go v1.29.0/go.mod h1:YE2RhdIuDbA5E5bTdciG9KrW3+TiEONeUWCqxX9i1Fc=
 github.com/hexops/gotextdiff v1.0.3 h1:gitA9+qJrrTCsiCl7+kh75nPqQt1cx4ZkudSTLoUqJM=
