@@ -8,8 +8,8 @@ github.com/alecthomas/repr v0.5.2 h1:SU73FTI9D1P5UNtvseffFSGmdNci/O6RsqzeXJtP0Qs
 github.com/alecthomas/repr v0.5.2/go.mod h1:Fr0507jx4eOXV7AlPV6AVZLYrLIuIeSOWtW57eE/O/4=
 github.com/aws/aws-sdk-go-v2 v1.51.0 h1:YgeTMmAOHJmbxHhosw6etjGEKjceZZ82MsSBeSFJSMg=
 github.com/aws/aws-sdk-go-v2 v1.51.0/go.mod h1:mqpP5DVsc4MthqzeVMC+f2KBfAnF0wJxjw5FND0SMes=
-github.com/aws/aws-sdk-go-v2/credentials v1.21.9 h1:SCHhy7FuAvWn01b4D/+5tI1JUT9H9A9mKcB1AnFNg2U=
-github.com/aws/aws-sdk-go-v2/credentials v1.21.9/go.mod h1:DdO2Rl0nSPSO1DFuI8l3S5y6tqFIDfn/EqeXzlw9mRw=
+github.com/aws/aws-sdk-go-v2/credentials v1.22.1 h1:EQEZIZAjuPXNqkhn3QWfjLmFeHcRjhFGjog1zeLLhKE=
+github.com/aws/aws-sdk-go-v2/credentials v1.22.1/go.mod h1:RhruHLnNnFtVIM/0zhJnThvzosMdPZuf9Tr0AOaQKt0=
 github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.18 h1:VdmjiBQw5Z24o47SU36UP30ylBJs0XG7ZtTmsEIHFrs=
 github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.18/go.mod h1:QKTWY/Jc2aKbQNGM1hfedGsIKuY07Gjuid0QatCRjOw=
 github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.18 h1:L2IWjWujCWZViuktoieVECY9b1U4nMNBYzyDXeqPPfM=
